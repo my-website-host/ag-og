@@ -49,7 +49,7 @@ export const NOTES_CONFIG: NotesAppConfig = {
       body: 'Itna jyada appreciate krti he yar vo mujhe, vo bhi ese randomly, in between chats, like ese occasions pr to theek he, ye randomly krti heee! Sakshi and Nayan hi krte the, ab ye bhi he, who notices and tells me. Like I really dont know kese react krna hota he 🫠😭 I just keep smiling :)'
     },
     {
-      id: 'note-5',
+      id: 'note-6',
       title: 'Her Safe Space :)',
       isoDate: '2026-11-26',
       displayDate: '~3 weeks ago',
@@ -57,7 +57,7 @@ export const NOTES_CONFIG: NotesAppConfig = {
       body: 'What is more comforting than this? Like vo kisi k sath itna share nai kr paati thi, kisiko kuch nai batati thi, she is the mysterious person in her clg, and I am able to provide her safe space where she can share anything, like har choti baat without feeling to get judged, it is so special to me yrr..',
     },
     {
-      id: 'note-6',
+      id: 'note-7',
       title: 'Officially Her Best Friend!',
       isoDate: '2026-12-01',
       displayDate: '1 Dec',
@@ -65,7 +65,7 @@ export const NOTES_CONFIG: NotesAppConfig = {
       body: 'Bhaiiii! Jiska koi bsf nai rha he, uska me bsf hu! Starting me mene kaha tha use ki I will try to get that best friend tag in her life and aaj ho gaya vo, like just in a month, itna sab ho gaya h, I am unable to believe it, one of the best things happened to me in 2026!',
     },
     {
-      id: 'note-7',
+      id: 'note-8',
       title: 'She Put Efforts For MEEEE 😭',
       isoDate: '2026-12-06',
       displayDate: '6 Dec',
