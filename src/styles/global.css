@@ -1,0 +1,165 @@
+:root {
+  --font-display: 'Fredoka', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --ink-900: #f6f3ff;
+  --ink-700: #d1c8eb;
+  --ink-500: #9d92bd;
+  --surface-white: #181329;
+  --surface-soft: #100c1c;
+
+  --pink: #ff5c8a;
+  --coral: #ff856d;
+  --sunny: #ffd166;
+  --mint: #2ec4b6;
+  --violet: #7c5cff;
+  --sky: #56b4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  color: var(--ink-900);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+/* Custom sleek scrollbars inside phone */
+.phone-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.phone-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.phone-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+}
+
+@keyframes phoneBuzz {
+  0%,
+  55%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  58% {
+    transform: translate3d(-3px, 1px, 0) rotate(-1.5deg);
+  }
+  61% {
+    transform: translate3d(3px, -1px, 0) rotate(1.5deg);
+  }
+  64% {
+    transform: translate3d(-3px, 0, 0) rotate(-1.2deg);
+  }
+  67% {
+    transform: translate3d(3px, 1px, 0) rotate(1.2deg);
+  }
+  70% {
+    transform: translate3d(-2px, -1px, 0) rotate(-0.8deg);
+  }
+  73% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+}
+
+@keyframes rippleOut {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes typingBounce {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.45;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.buzz-animation {
+  animation: phoneBuzz 2.2s ease-in-out infinite;
+}
+
+@keyframes tableGlowPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  60% {
+    opacity: 0.95;
+  }
+}
+
+.table-glow-pulse {
+  animation: tableGlowPulse 2.2s ease-in-out infinite;
+}
+
+.buzz-ripple {
+  animation: rippleOut 2.2s ease-out infinite;
+}
+
+.buzz-ripple-delayed {
+  animation: rippleOut 2.2s ease-out 0.35s infinite;
+}
+
+.float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.typing-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c8bef0;
+  display: inline-block;
+  animation: typingBounce 1.15s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.typing-dot:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
