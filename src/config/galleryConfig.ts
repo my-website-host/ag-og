@@ -121,6 +121,13 @@ export const GALLERY_CONFIG: GalleryAppConfig = {
       src: mediaUrl('screenshots', 'zepto_order.jpeg'),
       caption: 'Zepto order',
     },
+    {
+      id: 'ss-gift',
+      folder: 'screenshots',
+      type: 'image',
+      src: mediaUrl('screenshots', 'mere_liye_efforts.jpeg'),
+      caption: 'MERE liye Efforts!!',
+    },
 
     // --- Local Videos ---
     {
